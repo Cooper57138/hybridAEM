@@ -1,0 +1,30 @@
+[
+  {
+    "id": "promocard",
+    "fields": [
+      { "component": "text",       "name": "title",       "label": "Title" },
+      { "component": "richtext",   "name": "description", "label": "Description" },
+      { "component": "text",       "name": "ctaText",     "label": "CTA text" },
+      { "component": "aem-content","name": "ctaLink",     "label": "CTA link" },
+      { "component": "reference",  "name": "image",       "label": "Image", "multi": false }
+    ]
+  },
+  {
+    "id": "producttile",
+    "fields": [
+      { "component": "text", "name": "sku",   "label": "SKU" },
+      { "component": "text", "name": "name",  "label": "Name" },
+      { "component": "text", "name": "price", "label": "Price" }
+    ]
+  },
+  {
+    "id": "feature-banner",
+    "fields": [
+      { "component": "text",       "name": "eyebrow", "label": "Eyebrow" },
+      { "component": "text",       "name": "title",   "label": "Title" },
+      { "component": "reference",  "name": "image",   "label": "Background image" },
+      { "component": "text",       "name": "ctaText", "label": "CTA text" },
+      { "component": "aem-content","name": "ctaLink", "label": "CTA link" }
+    ]
+  }
+]

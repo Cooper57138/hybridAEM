@@ -1,0 +1,11 @@
+{
+  "alloworigin": ["https://experience.adobe.com"],
+  "alloworiginregexp": [],
+  "supportedmethods": ["GET","HEAD","POST","OPTIONS","PUT","DELETE"],
+  "supportedheaders": ["Origin","Accept","X-Requested-With","Content-Type","Access-Control-Request-Method","Access-Control-Request-Headers","Authorization"],
+  "exposedheaders": [],
+  "maxage:Integer": 1800,
+  "supportscredentials": true,
+  "alloworiginsubdomains": false,
+  "allowedpaths": ["/content/hybrid/.*"]
+}

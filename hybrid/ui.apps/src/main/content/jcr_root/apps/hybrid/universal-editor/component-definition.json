@@ -1,0 +1,61 @@
+{
+  "groups": [
+    {
+      "title": "Hybrid Custom",
+      "id": "hybrid-custom",
+      "components": [
+        {
+          "title": "Promo Card",
+          "id": "promocard",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "hybrid/components/promocard",
+                "template": {
+                  "title": "Headline",
+                  "description": "<p>Body</p>",
+                  "ctaText": "Learn more",
+                  "ctaLink": "#"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Product Tile",
+          "id": "producttile",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "hybrid/components/producttile",
+                "template": {
+                  "sku": "",
+                  "name": "Product name",
+                  "price": "0.00"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Feature Banner",
+          "id": "feature-banner",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "hybrid/components/feature-banner",
+                "template": {
+                  "eyebrow": "New",
+                  "title": "Feature title",
+                  "image": "",
+                  "ctaText": "Explore",
+                  "ctaLink": "#"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

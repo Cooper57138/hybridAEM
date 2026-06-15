@@ -1,0 +1,8 @@
+{
+  "mappings": [
+    "/content/hybrid/:/"
+  ],
+  "includes": [
+    "/content/hybrid/"
+  ]
+}

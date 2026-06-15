@@ -1,0 +1,23 @@
+<sly data-sly-use.card="com.example.hybrid.core.models.PromoCard"/>
+<div class="cmp-promocard"
+     data-aue-resource="urn:aemconnection:${resource.path}"
+     data-aue-type="component"
+     data-aue-model="promocard"
+     data-aue-label="Promo Card">
+
+  <img class="cmp-promocard__img"
+       data-sly-test="${card.image}"
+       src="${card.image}" alt="${card.title}"
+       data-aue-prop="image" data-aue-type="media" data-aue-label="Image"/>
+
+  <h3 class="cmp-promocard__title"
+      data-aue-prop="title" data-aue-type="text" data-aue-label="Title">${card.title}</h3>
+
+  <div class="cmp-promocard__desc"
+       data-aue-prop="description" data-aue-type="richtext" data-aue-label="Description">
+    ${card.description @ context='html'}
+  </div>
+
+  <a class="cmp-promocard__cta" href="${card.ctaLink}"
+     data-aue-prop="ctaText" data-aue-type="text" data-aue-label="CTA">${card.ctaText}</a>
+</div>

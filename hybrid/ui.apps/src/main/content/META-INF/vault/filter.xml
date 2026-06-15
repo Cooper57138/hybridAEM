@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/apps/hybrid/clientlibs"/>
+    <filter root="/apps/hybrid/components"/>
+    <filter root="/apps/hybrid/i18n"/>
+    <filter root="/apps/hybrid/universal-editor"/>
+</workspaceFilter>

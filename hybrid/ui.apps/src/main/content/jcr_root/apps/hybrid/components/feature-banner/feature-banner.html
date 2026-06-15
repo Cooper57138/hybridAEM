@@ -1,0 +1,19 @@
+<sly data-sly-use.banner="com.example.hybrid.core.models.FeatureBanner"/>
+<div class="feature-banner"
+     data-aue-resource="urn:aemconnection:${resource.path}"
+     data-aue-type="component"
+     data-aue-model="feature-banner"
+     data-aue-label="Feature Banner">
+  <div class="feature-banner__bg">
+    <img data-sly-test="${banner.image}" src="${banner.image}" alt="${banner.title}"
+         data-aue-prop="image" data-aue-type="media" data-aue-label="Background image"/>
+  </div>
+  <div class="feature-banner__content">
+    <span class="feature-banner__eyebrow"
+          data-aue-prop="eyebrow" data-aue-type="text" data-aue-label="Eyebrow">${banner.eyebrow}</span>
+    <h2 class="feature-banner__title"
+        data-aue-prop="title" data-aue-type="text" data-aue-label="Title">${banner.title}</h2>
+    <a class="feature-banner__cta" href="${banner.ctaLink}"
+       data-aue-prop="ctaText" data-aue-type="text" data-aue-label="CTA">${banner.ctaText}</a>
+  </div>
+</div>

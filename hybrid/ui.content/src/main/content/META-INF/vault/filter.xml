@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/hybrid" mode="merge"/>
+    <filter root="/content/hybrid" mode="merge"/>
+    <filter root="/content/dam/hybrid" mode="merge">
+        <exclude pattern="/content/dam/hybrid(/.*)?"/>
+        <include pattern="/content/dam/hybrid/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/hybrid/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/hybrid" mode="merge"/>
+</workspaceFilter>

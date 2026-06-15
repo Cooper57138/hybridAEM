@@ -1,0 +1,7 @@
+{
+  "allow.empty:Boolean": true,
+  "allow.hosts": ["experience.adobe.com"],
+  "allow.hosts.regexp": [],
+  "filter.methods": ["POST","PUT","DELETE","COPY","MOVE"],
+  "exclude.agents.regexp": []
+}

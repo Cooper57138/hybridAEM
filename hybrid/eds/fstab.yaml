@@ -1,0 +1,2 @@
+mountpoints:
+  /: "https://author-p<PROGRAM>-e<ENV>.adobeaemcloud.com/bin/franklin.delivery/<owner>/<repo>/main"
